@@ -61,8 +61,8 @@ importers:
         specifier: ^7.1.0
         version: 7.1.0
       capacitor-udp:
-        specifier: file:..
-        version: 'file:'
+        specifier: link:..
+        version: link:..
     devDependencies:
       '@capacitor/cli':
         specifier: ^7.1.0
@@ -77,8 +77,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.1
       capacitor-udp:
-        specifier: file:../..
-        version: 'file:'
+        specifier: link:../..
+        version: link:../..
       chokidar:
         specifier: ~3.5.3
         version: 3.5.3
@@ -962,9 +962,6 @@ packages:
   callsites@3.1.0:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
-
-  'capacitor-udp@file:':
-    resolution: {directory: '', type: directory}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -3825,11 +3822,6 @@ snapshots:
       get-intrinsic: 1.3.0
 
   callsites@3.1.0: {}
-
-  'capacitor-udp@file:':
-    dependencies:
-      '@capacitor/core': 7.1.0
-      rimraf: 6.0.1
 
   chalk@4.1.2:
     dependencies:

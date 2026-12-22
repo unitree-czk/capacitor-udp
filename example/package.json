@@ -12,7 +12,7 @@
     "@capacitor-community/electron": "^5.0.1",
     "@capacitor/android": "^7.1.0",
     "@capacitor/core": "^7.1.0",
-    "capacitor-udp": "file:.."
+    "capacitor-udp": "link:.."
   },
   "devDependencies": {
     "@capacitor/cli": "^7.1.0",

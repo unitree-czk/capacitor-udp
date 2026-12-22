@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@capacitor-community/electron": "^5.0.0",
-    "capacitor-udp": "file:../..",
+    "capacitor-udp": "link:../..",
     "chokidar": "~3.5.3",
     "electron-is-dev": "~2.0.0",
     "electron-serve": "~1.1.0",
